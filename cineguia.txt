@@ -1,0 +1,32 @@
+15 "Voce quer assistir um filme (1) ou uma serie (2)?" 7 23
+7 "Voce prefere um filme unico (1) ou uma trilogia/sequencia (2)?" 3 11
+3 "Voce busca um filme para relaxar e se divertir (1) ou algo para prender sua atencao e pensar (2)?" 1 5
+23 "Voce prefere uma serie curta/minisserie (1 temporada) (1) ou uma serie longa (varias temporadas) (2)?" 19 27 
+1 "Foco em Comedia/Romance (1) ou Animacao/Familia (2)?" 0 2
+0 "Recomendamos para voce: \n \n 'O Diario de Bridget Jones', com duracao de 1h37min e disponivel na Netflix e Disney+. \n \n 'Simplesmente Acontece', com duracao de 1h42min e disponivel na Netflix." -1 -1
+2 "Recomendamos para voce: \n \n 'A Viagem de Chihiro', com duracao de 2h05min e disponivel na Netflix. \n \n 'O Rei Leao', com duracao de 1h28min e disponivel no Disney+." -1 -1
+5 "Foco em Acao/Aventura (1) ou Suspense/Terror/Drama (2)?" 4 6
+4 "Recomendamos para voce: \n \n 'Mad Max: Estrada da Furia', com duracao de 2h e disponivel na Netflix. \n \n 'A Origem', com duracao de 2h28min e disponivel na HBO Max." -1 -1
+6 "Recomendamos para voce: \n \n 'Parasita', com duracao de 1h12min e disponivel no Prime Video. \n \n 'Clube da Luta', com duracao de 2h19min e disponivel no Prime Video." -1 -1
+11 "Voce prefere um universo fantastico (Herois, Magia, Ficcao Cientifica) (1) ou um universo realista (Acao, Espionagem, Crime) (2)?" 9 13
+9 "Foco em Herois/Ficcao Cientifica (1) ou Magia/Fantasia (2)?" 8 10
+8 "Recomendamos para voce: \n \n 'Matrix', com duracao de 6h40min e disponivel na HBO Max e Netflix. \n \n 'Batman (Nolan)', com duracao de 7h36min e disponivel na Netflix." -1 -1
+10 "Recomendamos para voce: \n \n 'O Senhor dos Aneis', com duracao de 11h30min e disponivel na HBO Max. \n \n 'Harry Potter', com duracao de 19h38min e disponivel na HBO Max e no Prime Video." -1 -1
+13 "Foco em Acao/Espionagem (1) ou Drama/Crime (2)?" 12 14
+12 "Recomendamos para voce: \n \n 'John Wick', com duracao de 6h58min e disponivel no Prime Video.\n \n 'Missao Impossivel', com duracao de 15h35min e disponivel no Prime Video." -1 -1
+14 "Recomendamos para voce: \n \n 'O Poderoso Chefao', com duracao de 9h43min e disponivel na Netflix. \n \n 'Millennium (Sueca)', com duracao de 6h51min e disponivel na HBO Max." -1 -1
+23 "Voce prefere uma serie curta/minisserie (1 temporada) (1) ou uma serie longa (varias temporadas) (2)?" 19 27
+19 "Voce prefere algo realista (1) ou fantasia/ficcao cientifica (2)?" 17 21
+17 "Voce busca algo leve e divertido (1) ou intenso e serio (2)?" 16 18
+16 "Recomendamos para voce: \n \n 'Fleabag', com duracao de 5h e disponivel no Prime Video. \n \n 'O Urso (The Bear)', com duracao de 6h30min e disponivel no Disney+. -1 -1
+18 "Recomendamos para voce: \n \n 'O Gambito da Rainha', com duracao de 6h30min e disponivel na Netflix. \n \n 'Treta (Beef)', com duracao de 5h e disponivel na Netflix. -1 -1
+21 "Prefere Ficcao Cientifica (1) ou Fantasia/Terror (2)?" 20 22
+20 "Recomendamos para voce: \n \n 'Black Mirror', com duracao de 6h30min e disponivel na Netflix. \n \n 'Love, Death & Robots', com duracao de 9h44min e disponivel na Netflix." -1 -1
+22 "Recomendamos para voce: \n \n 'A Maldicao da Residencia Hill', com duracao de 8h e disponivel na Netflix. \n \n 'Missa da Meia-Noite', com duracao de 7h e disponivel na Netflix." -1 -1
+27 "Voce prefere algo realista (1) ou fantasia/ficcao cientifica (2)?" 25 29
+25 "Voce prefere uma serie com um tom mais leve e otimista (1), ou uma narrativa mais complexa e com reviravoltas dramaticas (2)?" 24 26
+24 "Recomendamos para voce: \n \n 'The Office (US)', com duracao de 75h e disponivel na Netflix e HBO Max. \n \n 'Parks and Recreation', com duracao de 40h e disponivel no Prime Video." -1 -1
+26 "Recomendamos para voce: \n \n 'The Crown', com duracao de 60h e disponivel na Netflix. \n \n 'Breaking Bad', com duracao de 46h e disponivel na Netflix." -1 -1
+29 "Voce prefere uma serie com um tom mais leve e otimista (1), ou uma narrativa mais complexa e com reviravoltas dramaticas (2)?" 28 30
+28 "Recomendamos para voce: \n \n 'Doctor Who', com duracao variavel e disponivel no Disney+. \n \n 'The Good Place', com duracao de 25h e disponivel na Netflix." -1 -1
+30 "Recomendamos para voce: \n \n 'Game Of Thrones', com duracao de 70h e disponivel na HBO Max. \n \n 'Westworld', com duracao de 30h e disponivel na HBO Max." -1 -1
